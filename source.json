@@ -1,7 +1,23 @@
 {
+  "identifier": "com.personal.pocketpaws.feed",
+  "name": "Puppy Pockets Playtests",
+  "news": [],
   "apps": [
     {
+      "localizedDescription": "Find the hidden puppies in 3,000 offline logic puzzles.",
+      "name": "Puppy Pockets",
+      "developerName": "ShawntPersonal-pixel",
       "versions": [
+        {
+          "downloadURL": "https://raw.githubusercontent.com/ShawntPersonal-pixel/PocketPaws-Updates/main/builds/1.3.17/PocketPaws.ipa",
+          "date": "2026-12-08T04:55:06Z",
+          "minOSVersion": "17.0",
+          "size": 1179151,
+          "version": "1.3.17",
+          "buildVersion": "21",
+          "localizedDescription": "Dark boards favor brighter colors and larger brightness differences along shared borders. Blue/green, blue/purple, orange/red and yellow/white regions are kept apart.",
+          "sha256": "49638db51bc3d909e0e6d48542b9eb199916cedd7811c9e4b2500833df3f92dc"
+        },
         {
           "localizedDescription": "Dark mode now separates similar colors on every board and traces a fine boundary between regions for dim screens.",
           "minOSVersion": "17.0",
@@ -171,16 +187,10 @@
           "size": 375609
         }
       ],
+      "bundleIdentifier": "com.personal.pocketpaws.game",
       "iconURL": "https://raw.githubusercontent.com/ShawntPersonal-pixel/PocketPaws-Updates/main/icon.png",
-      "localizedDescription": "Find the hidden puppies in 3,000 offline logic puzzles.",
-      "developerName": "ShawntPersonal-pixel",
-      "appPermissions": {},
-      "name": "Puppy Pockets",
-      "bundleIdentifier": "com.personal.pocketpaws.game"
+      "appPermissions": {}
     }
   ],
-  "news": [],
-  "name": "Puppy Pockets Playtests",
-  "sourceURL": "https://raw.githubusercontent.com/ShawntPersonal-pixel/PocketPaws-Updates/main/source.json",
-  "identifier": "com.personal.pocketpaws.feed"
+  "sourceURL": "https://raw.githubusercontent.com/ShawntPersonal-pixel/PocketPaws-Updates/main/source.json"
 }
